@@ -4,8 +4,10 @@ Hi, I'm Jago. I make stuff sometimes.
 [![](https://komarev.com/ghpvc/?username=jagopb&style=flat-square&color=blue)](https://komarev.com/) <img alt="GitHub" src="https://img.shields.io/badge/dynamic/json?logo=github&label=GitHub+Followers&labelColor=282c34&color=181717&query=%24.data.totalSubs&url=https%3A%2F%2Fapi.spencerwoo.com%2Fsubstats%2F%3Fsource%3Dgithub%26queryKey%3Djagopb&longCache=true"/>
 
 ## 📂 Projects
-  - 🌐 <a href="https://goofert.org/">Website</a> - My personal site!
-  - ⛏️ <a href="https://github.com/Goofert42/MineTimer">MineTimer</a> - Record your Minecraft playtime with ease!
+  - 🌐 <a href="https://jago.zip/">Website</a> - My personal site!
+
+  - **⛏️ MC Plugins:**
+    - ⏳ <a href="https://github.com/jagopb/waitforme">WaitForMe</a> - A lightweight Paper plugin that pauses gameplay on a native waiting screen until enough players are online.
 
 ## 📊 Stats
 <div align="center">
